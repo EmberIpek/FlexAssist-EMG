@@ -1,7 +1,9 @@
 # Technica 2026 - Hackathon Winner
 
-### EMG-Controlled Hand Flexion Assistive Device
 ### Ember Ipek
+
+### EMG-Controlled Hand Flexion Assistive Device
+
 ### Demo
 
 [![Watch the video](https://img.youtube.com/vi/SXFi_Bxvxfk/hqdefault.jpg)](https://www.youtube.com/watch?v=SXFi_Bxvxfk)
